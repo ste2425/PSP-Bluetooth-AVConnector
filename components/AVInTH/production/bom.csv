@@ -1,0 +1,4 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+J1,CUI_SP-3541,1,SP-3541,
+J2_2,PinHeader_1x04_P2.54mm_Vertical,1,Conn_01x04_Pin,
+J4,PinSocket_2x08_P2.54mm_Vertical,1,Conn_02x08_Odd_Even,

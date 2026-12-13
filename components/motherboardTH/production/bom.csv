@@ -1,0 +1,9 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+C1,C_Disc_D5.0mm_W2.5mm_P5.00mm,1,C1uf,
+C2,C_Disc_D5.0mm_W2.5mm_P5.00mm,1,C100nf,
+C4,CP_Radial_D5.0mm_P2.00mm,1,C_Polarized 10uf,
+J1,PinHeader_1x06_P2.54mm_Vertical,1,Conn_01x06,
+"J2, J3",PinSocket_2x08_P2.54mm_Vertical,2,Conn_02x08_Odd_Even,
+"R5, R6",R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,2,R10k,
+R7,R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,1,R47K,
+U1,WIFI-SMD_ESP32-WROOM-32E,1,ESP32-WROOM-32E(4MB),C701341
